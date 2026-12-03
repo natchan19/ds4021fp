@@ -1,15 +1,16 @@
 ## Software and platform
-Python Version:
+Python Version: 
 
-Jupyter notebooks:
+Jupyter notebooks: 
 
-Packages: 
+Packages: numpy, pandas, matplotlib, seaborn, scikit-learn (version 1.2 or newer, because class_weight in HistGradientBoostingClassifier was added in 1.2).
 
 Operating System:
 
 
 ## A map of documentation
 
+```text
 ds4021fp/
 ├── Data/
 │   ├── WA_Fn-UseC_-Telco-Customer-Churn.csv
@@ -22,6 +23,7 @@ ds4021fp/
 │   └── 03_neural_network.ipynb
 ├── OUTPUT
 └── README.md
+```
 
 ## Group Member Responsibilities
 Ava Nguyen:
