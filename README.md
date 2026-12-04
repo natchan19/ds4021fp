@@ -1,11 +1,14 @@
 ## Software and platform
 Python Version: 
+Ava: Python 3.14, scikit-learn 1.8
+Natalie: Python 3.11, scikit-learn 1.9.1
+Madison: Python 3.13
 
 Jupyter notebooks: 01_notebook.ipynb, 02_bagging_and_boosting.ipynb, 03_neural_network.ipynb
 
 Packages: numpy, pandas, matplotlib, seaborn, scikit-learn (version 1.2 or newer, because class_weight in HistGradientBoostingClassifier was added in 1.2).
 
-Operating System: 
+Operating System: macOS, Windows
 
 
 ## A map of documentation
@@ -26,8 +29,8 @@ ds4021fp/
 ```
 
 ## Group Member Responsibilities
-Ava Nguyen:
+Ava Nguyen: Student 1, Elastic-net Logistic Regression and Support Vector Machine (SVC).
 
-Natalie Chandler: Student 2, baggging with random forest and boosting with histogram gradient booster classifier.
+Natalie Chandler: Student 2, bagging with random forest and boosting with histogram gradient booster classifier.
 
-Madison Xu: 
+Madison Xu: Student 3, one neural network in PyTorch.
