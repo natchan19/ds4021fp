@@ -6,7 +6,7 @@ Madison: Python 3.13
 
 Jupyter notebooks: 01_notebook.ipynb, 02_bagging_and_boosting.ipynb, 03_neural_network.ipynb
 
-Packages: numpy, pandas, matplotlib, seaborn, scikit-learn (version 1.2 or newer, because class_weight in HistGradientBoostingClassifier was added in 1.2).
+Packages: numpy, pandas, matplotlib, seaborn, scikit-learn (version 1.2 or newer, because class_weight in HistGradientBoostingClassifier was added in 1.2), torch (Pytorch).
 
 Operating System: macOS, Windows
 
