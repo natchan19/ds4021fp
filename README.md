@@ -21,6 +21,7 @@ ds4021fp/
 │   ├── telco_churn_remaining_80pct.csv
 │   └── telco_churn_reporting_20pct.csv
 ├── NOTEBOOKS/
+│   ├── 00_descriptive_analysis.ipynb
 │   ├── 01_notebook.ipynb
 │   ├── 02_bagging_and_boosting.ipynb
 │   └── 03_neural_network.ipynb
