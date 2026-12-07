@@ -24,8 +24,7 @@ ds4021fp/
 │   ├── 00_descriptive_analysis.ipynb
 │   ├── 01_notebook.ipynb
 │   ├── 02_bagging_and_boosting.ipynb
-│   ├── 03_neural_network.ipynb
-│   └── 04_neural_network.ipynb
+│   └── 03_neural_network.ipynb
 ├── OUTPUT/
 ├── README.md
 └── final_report.pdf
