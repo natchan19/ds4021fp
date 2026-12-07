@@ -11,7 +11,7 @@ Packages: numpy, pandas, matplotlib, seaborn, scikit-learn (version 1.2 or newer
 Operating System: macOS, Windows
 
 
-## A map of documentation
+## Map of documentation
 
 ```text
 ds4021fp/
@@ -24,9 +24,11 @@ ds4021fp/
 │   ├── 00_descriptive_analysis.ipynb
 │   ├── 01_notebook.ipynb
 │   ├── 02_bagging_and_boosting.ipynb
-│   └── 03_neural_network.ipynb
+│   ├── 03_neural_network.ipynb
+│   └── 04_neural_network.ipynb
 ├── OUTPUT/
-└── README.md
+├── README.md
+└── final_report.pdf
 ```
 
 ## Group Member Responsibilities
